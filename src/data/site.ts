@@ -279,7 +279,7 @@ export const ARCHIVE: ArchiveItem[] = [
       "A complete website for a live broadcasting platform and real-time score updates with a rich CMS",
     tags: ["Web design", "Front-end", "Live platform"],
     image: "https://i.ibb.co/mFCks5Yr/thomiansmedia.webp",
-    liveUrl: "https://live.thomiansmedia.us/",
+    liveUrl: "https://thomians-media-cms.architecturezen8.workers.dev/",
   },
   {
     id: "nova",
