@@ -250,8 +250,10 @@ export const SOCIALS = [
   { label: "Instagram", href: "https://instagram.com" },
 ];
 
-export const PORTRAIT =
-  "https://images.pexels.com/photos/38017833/pexels-photo-38017833.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=960";
+/** About-page photograph — leave this empty until you have a real one, and the
+    page shows the typographic monogram card instead. To use a photo, drop it in
+    `public/` (e.g. "/portrait.jpg") or paste any URL. */
+export const PORTRAIT = "";
 
 /* ---------- full archive page ---------- */
 export type ArchiveCategory = "Website" | "UI/UX" | "Graphic Design";

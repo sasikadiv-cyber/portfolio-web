@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { ABOUT_BIO, PORTRAIT, PROFILE, STATS } from "../data/site";
+import { ABOUT_BIO, PROFILE, STATS } from "../data/site";
 import { useReveal } from "../lib/hooks";
 import BuildingSection from "./BuildingSection";
 import PageBanner from "./PageBanner";
+import PortraitCard from "./PortraitCard";
 import ProcessSection from "./ProcessSection";
 
 /** Counts up to a number when scrolled into view — years are shown as-is. */
@@ -64,23 +65,12 @@ export default function AboutPage({ onContact }: { onContact: () => void }) {
       {/* ---------------- portrait + story ---------------- */}
       <section className="mt-14 grid gap-y-12 border-b border-line pb-16 md:mt-20 md:grid-cols-12 md:gap-x-12 md:pb-24">
         <div className="md:col-span-4">
-          <div
-            data-reveal
-            className="img-frame rv-media group rounded-[18px] overflow-hidden border border-line"
-          >
-            <img
-              src={PORTRAIT}
-              alt={`Portrait of ${PROFILE.name}`}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-              className="img-portrait aspect-[4/5] w-full object-cover"
-            />
-          </div>
-          <p data-reveal className="mt-5 text-[13px] text-mute">
-            {PROFILE.name}, {PROFILE.location}
-          </p>
-
+          <PortraitCard
+            name={PROFILE.name}
+            initials={PROFILE.initials}
+            role={PROFILE.role}
+            location={PROFILE.location}
+          />
           {/* availability chip */}
           <div
             data-reveal
