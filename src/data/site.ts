@@ -5,7 +5,8 @@ export const PROFILE = {
   location: "Kandy, Sri Lanka",
   timezone: "Asia/Colombo",
   email: "sasikadiv@gmail.com",
-  phone: "+94 71 234 5678",
+  phone: "+94 70 345 3067",
+  whatsapp: "94703453067",
   intro:
     "I build websites — mostly with React, TypeScript and Tailwind. I've been learning by making things since 2020, and I'd rather show you the projects that actually exist than a list of logos.",
 };
@@ -244,10 +245,12 @@ export const BUILDING = [
 ];
 
 export const SOCIALS = [
-  { label: "LinkedIn", href: "https://linkedin.com" },
-  { label: "GitHub", href: "https://github.com" },
-  { label: "Facebook", href: "https://facebook.com" },
-  { label: "Instagram", href: "https://instagram.com" },
+  { label: "GitHub", href: "https://github.com/sasikadiv-cyber" },
+  { label: "Instagram", href: "https://www.instagram.com/sasikadiv/" },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/94703453067?text=Hi%20Sasika%20%E2%80%94%20I%20found%20your%20site",
+  },
 ];
 
 /** About-page photograph — leave this empty until you have a real one, and the
