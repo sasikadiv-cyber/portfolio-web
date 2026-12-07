@@ -93,7 +93,7 @@ export default function Hero() {
         {/* status — sonar dot, label, drawn rule */}
         <div data-reveal className="flex items-center gap-2.5">
           <span className="sonar h-1.5 w-1.5 rounded-full bg-accent" />
-          <span className="label">Available for work — Q2 2026</span>
+          <span className="label">Building for the web since 2020</span>
           <span className="rule-draw ml-3 hidden sm:block" />
         </div>
 

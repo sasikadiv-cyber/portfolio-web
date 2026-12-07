@@ -7,7 +7,18 @@ export const PROFILE = {
   email: "sasikadiv@gmail.com",
   phone: "+94 71 234 5678",
   intro:
-    "I design and build for the web — interfaces that look considered, and code that keeps them fast and accessible. Alongside development I do brand and graphic design, so the whole presence of a business feels like one idea.",
+    "I build websites — mostly with React, TypeScript and Tailwind. I've been learning by making things since 2020, and I'd rather show you the projects that actually exist than a list of logos.",
+};
+
+/* ---------- about page copy ----------
+   Plain and true: no invented agencies, no invented years. */
+export const ABOUT_BIO = {
+  lead: "I started learning to build websites in 2020 — by making them, breaking them, and making them again. Most of what I know came from trying to build something I wanted to exist and then finding out why it didn't work.",
+  body: [
+    "The projects I've built are the ones on this site. Thomians' Media is the real one — I worked as the web developer for the media unit's site. The rest are hobby builds, made to learn a stack properly rather than to sell.",
+    "These days I work almost entirely with AI as part of the process — for scaffolding, debugging, and thinking out loud. What that means in practice: I move faster than I used to, and I'm honest about what I'm still learning. The build is mine, the taste is mine, and the work is out there to look at.",
+  ],
+  closing: "Still learning. Always building. Happy to talk about either.",
 };
 
 /* ---------- cinematic imagery ----------
@@ -158,85 +169,77 @@ export const SERVICES = [
   },
 ];
 
-export const EXPERIENCE = [
+/* ---------- the process, told honestly ----------
+   Replaces the old "Experience" list: no invented studios, just how the work
+   actually gets made. */
+export const PROCESS = [
   {
-    period: "2019 — Present",
-    role: "Independent Developer & Designer",
-    org: "Own practice, Kandy",
-    note: "Web development and design work for founders, startups and small businesses.",
+    n: "01",
+    title: "Understand the problem",
+    text: "Before any pixels — what the site is for, who it's for, and what has to be true for it to be worth building.",
+    icon: "compass",
   },
   {
-    period: "2016 — 2019",
-    role: "UI/UX Designer",
-    org: "Northline, Singapore",
-    note: "Designed product flows for a payments platform serving four regional markets.",
+    n: "02",
+    title: "Sketch the structure",
+    text: "Wireframes first, in the browser or on paper. The layout gets settled while changing it is still cheap.",
+    icon: "layout",
   },
   {
-    period: "2013 — 2016",
-    role: "Graphic Designer",
-    org: "Studio Mora, Kandy",
-    note: "Identity, print and digital work for hospitality, retail and cultural clients.",
+    n: "03",
+    title: "Design and build together",
+    text: "The interface is designed in code as it is designed on screen — so what you see is what actually ships.",
+    icon: "code",
+  },
+  {
+    n: "04",
+    title: "Ship, then keep going",
+    text: "Deployed, measured, and iterated on. Learning from the live thing beats perfecting it in a folder.",
+    icon: "rocket",
   },
 ];
 
+/* ---------- honest numbers only ----------
+   `count` has to be a number — the value is computed from it, so the figures
+   can never drift away from the truth. */
 export const STATS = [
-  { value: "3+", label: "Years of practice" },
-  { value: "80+", label: "Projects delivered" },
-  { value: "9", label: "Countries" },
-  { value: "6", label: "Clients per year" },
+  { count: 1, label: "Live client project" },
+  { count: 2020, label: "Building for the web since" },
+  { count: 3, label: "Projects in the archive" },
+  { count: 6, label: "Years of learning by building" },
 ];
 
-export const CLIENTS = [
-  "Aurum Parfums",
-  "Vanta Financial",
-  "Monolith Architects",
-  "Noir Cosmetics",
-  "Ascent Property",
-  "Horo Timepieces",
-];
-
-export const TESTIMONIALS = [
+/* ---------- "What I'm building" ----------
+   Real, current work only — no invented client logos. */
+export const BUILDING = [
   {
-    quote:
-      "Sasika took our fragrance house from a logo on a napkin to a full identity and a store that feels like the brand. Revenue followed within two quarters.",
-    name: "Camille Fouret",
-    role: "Head of Brand, Aurum Parfums",
-    rating: 5,
+    title: "Thomians' Media",
+    meta: "Live — production",
+    text: "The website for a school broadcasting unit: match-day coverage, live scores and a CMS the students run themselves.",
+    icon: "broadcast",
+    href: "#/work/thomiansmedia",
+    hrefLabel: "Case study",
+    live: "https://live.thomiansmedia.us",
+    status: "live" as const,
   },
   {
-    quote:
-      "The calmest banking interface our users have seen. Onboarding time dropped by half within a quarter of the redesign.",
-    name: "Daniel Reyes",
-    role: "Product Lead, Vanta Financial",
-    rating: 5,
+    title: "Nova",
+    meta: "Hobby project",
+    text: "An end-to-end commerce build — storefront, cart, checkout, order management and an admin panel. Built to learn the whole stack.",
+    icon: "bag",
+    href: "#/work/nova",
+    hrefLabel: "Case study",
+    live: "https://novastorelk.vercel.app/",
+    status: "live" as const,
   },
   {
-    quote:
-      "Our photography finally has a home that stays out of its way. The site is quiet, fast, and endlessly praised by clients.",
-    name: "Elena Marlowe",
-    role: "Principal, Monolith Architects",
-    rating: 5,
-  },
-  {
-    quote:
-      "Nine regional teams now ship consistent work without a designer in every room. The system paid for itself in the first month.",
-    name: "Priya Nair",
-    role: "Design Director, Noir Cosmetics",
-    rating: 5,
-  },
-  {
-    quote:
-      "From naming to a platform that loads in under a second on 3G — one person, end to end, and everything on time.",
-    name: "James Okafor",
-    role: "Managing Director, Ascent Property",
-    rating: 4,
-  },
-  {
-    quote:
-      "An identity drawn from the geometry of our escapement wheel. Customers still mention the campaign a year later.",
-    name: "Marta Keller",
-    role: "Creative Lead, Horo Timepieces",
-    rating: 5,
+    title: "Ravin Fernando",
+    meta: "Hobby project",
+    text: "A photography folio — editorial type, full-bleed imagery and motion that stays out of the photograph's way.",
+    icon: "camera",
+    href: "#/work/photography",
+    hrefLabel: "Case study",
+    status: "build" as const,
   },
 ];
 
@@ -370,15 +373,14 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     id: "thomiansmedia",
     overview: [
       "The Thomians Media Unit needed a permanent home for everything it produced — match-day coverage, event recaps, announcements and an archive of years of footage. What existed was scattered across social platforms with no identity of its own.",
-      "I designed and built the platform end to end: a bold editorial layout that puts the latest coverage first, a video-first architecture tuned for slow connections, and an admin flow the students can run themselves. It is live in production and updated by the unit every week.",
+      "As the media unit's web developer I built the platform: a bold editorial layout that puts the latest coverage first, a video-first architecture tuned for slow connections, and an admin flow the students can run themselves. It is live in production and updated by the unit every week.",
     ],
-    role: "Design & development — end to end",
-    timeline: "2 months · 2026",
+    role: "Web development — the media unit's site",
+    timeline: "2026",
     deliverables: [
-      "Brand refresh",
-      "Website design",
-      "Front-end build",
-      "Back-end build",
+      "Website build",
+      "Front-end development",
+      "CMS setup",
       "Deployment & handover",
     ],
     stack: [

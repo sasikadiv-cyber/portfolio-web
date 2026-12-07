@@ -8,7 +8,6 @@ import Nav from "./components/Nav";
 import Preloader from "./components/Preloader";
 import ProjectPage from "./components/ProjectPage";
 import ServicesPage from "./components/ServicesPage";
-import Testimonials from "./components/Testimonials";
 import Work from "./components/Work";
 import WorkPage from "./components/WorkPage";
 import { ARCHIVE, HERO_IMAGE, PROJECT_DETAILS } from "./data/site";
@@ -327,7 +326,6 @@ export default function App() {
         <main>
           <Hero />
           <Work />
-          <Testimonials />
         </main>
       )}
 
