@@ -50,9 +50,13 @@ export default function Nav({
               goHome();
             }
           }}
-          className="flex items-baseline gap-2.5"
+          className="group flex items-center gap-2.5"
         >
-          <span className="text-[15px] font-medium tracking-[-0.02em] text-ink">
+          <span
+            aria-hidden
+            className="brand-mark h-[22px] shrink-0 transition-opacity duration-200 group-hover:opacity-80"
+          />
+          <span className="wordmark text-[17px] leading-none text-ink transition-opacity duration-200 group-hover:opacity-80">
             {PROFILE.name}
           </span>
         </a>

@@ -55,9 +55,17 @@ export default function Footer({
         <div className="grid gap-10 md:grid-cols-12 md:gap-8">
           {/* ---- identity ---- */}
           <div data-reveal className="order-1 md:col-span-4">
-            <p className="text-[15px] font-medium text-ink">{PROFILE.name}</p>
-            <p className="mt-2 max-w-xs text-[14px] leading-[1.7] text-mute">
-              {PROFILE.role} · {PROFILE.location}
+            <div className="flex items-center gap-2.5">
+              <span
+                aria-hidden
+                className="brand-mark h-[26px] shrink-0"
+              />
+              <p className="wordmark text-[19px] leading-none text-ink">
+                {PROFILE.name}
+              </p>
+            </div>
+            <p className="mt-2.5 max-w-xs text-[14px] leading-[1.7] text-mute">
+              {PROFILE.role}
             </p>
             <a
               href={`mailto:${PROFILE.email}`}
@@ -133,7 +141,7 @@ export default function Footer({
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-7xl flex-col gap-2.5 px-6 py-8 text-[13px] text-mute sm:flex-row sm:items-center sm:justify-between sm:py-6 md:px-10">
           <span className="max-sm:text-center">
-            © {year} {PROFILE.name}
+            © {year} <span className="wordmark text-[13.5px]">{PROFILE.name}</span>
           </span>
           <span className="max-sm:text-center">All rights reserved</span>
         </div>

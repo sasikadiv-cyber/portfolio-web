@@ -11,12 +11,10 @@ export default function PortraitCard({
   name,
   initials,
   role,
-  location,
 }: {
   name: string;
   initials: string;
   role: string;
-  location: string;
 }) {
   const hasPhoto = Boolean(PORTRAIT);
 
@@ -26,14 +24,19 @@ export default function PortraitCard({
       className="img-frame group relative aspect-[4/5] w-full overflow-hidden rounded-[18px] border border-line bg-paper-2"
     >
       {hasPhoto ? (
-        <img
-          src={PORTRAIT}
-          alt={`Portrait of ${name}`}
-          loading="eager"
-          fetchPriority="high"
-          decoding="async"
-          className="img-portrait h-full w-full object-cover"
-        />
+        /* a logo lockup, not a photograph — show all of it, on the brand's
+           own black field, with room to breathe */
+        <div className="absolute inset-0 bg-[#08080a]">
+          <img
+            src={PORTRAIT}
+            alt={`${name} — logo`}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
+            className="block h-full w-full object-contain p-[8%]"
+            style={{ filter: "none", transform: "none", scale: "1" }}
+          />
+        </div>
       ) : (
         <>
           {/* soft radial wash + hairline grid — the whole "portrait" */}
@@ -87,9 +90,6 @@ export default function PortraitCard({
               </p>
               <p className="mt-1.5 text-[12.5px] leading-snug text-mute">
                 {role}
-              </p>
-              <p className="mt-3 text-[11px] tracking-[0.16em] text-mute/70 uppercase">
-                {location}
               </p>
             </div>
           </div>

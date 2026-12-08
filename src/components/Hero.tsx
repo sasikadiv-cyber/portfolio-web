@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { HERO_IMAGE, MEDIA_VERSION, PROFILE } from "../data/site";
-import { useClock } from "../lib/hooks";
 
 const TITLE =
   "Web developer and designer building clear, considered digital work.";
@@ -25,7 +24,6 @@ function WordCascade({ text }: { text: string }) {
 }
 
 export default function Hero() {
-  const time = useClock(PROFILE.timezone);
   const mediaRef = useRef<HTMLDivElement>(null);
 
   /* gentle mouse parallax — the frame leans a few pixels toward the cursor */
@@ -130,9 +128,7 @@ export default function Hero() {
           >
             Start a project
           </a>
-          <span className="text-[13.5px] text-mute">
-            {PROFILE.location} · {time} local
-          </span>
+
         </div>
       </div>
     </section>

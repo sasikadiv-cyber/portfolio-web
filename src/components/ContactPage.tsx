@@ -107,8 +107,8 @@ export default function ContactPage() {
               </dd>
             </div>
             <div data-reveal style={{ ["--rv-delay" as string]: "140ms" }}>
-              <dt className="label mb-2">Based in</dt>
-              <dd className="text-[15px] text-ink-2">{PROFILE.location}</dd>
+              <dt className="label mb-2">School</dt>
+              <dd className="text-[15px] text-ink-2">{PROFILE.school}</dd>
             </div>
             <div data-reveal style={{ ["--rv-delay" as string]: "210ms" }}>
               <dt className="label mb-3">Elsewhere</dt>

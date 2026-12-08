@@ -69,7 +69,6 @@ export default function AboutPage({ onContact }: { onContact: () => void }) {
             name={PROFILE.name}
             initials={PROFILE.initials}
             role={PROFILE.role}
-            location={PROFILE.location}
           />
           {/* availability chip */}
           <div

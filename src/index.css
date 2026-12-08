@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+/* Gedbar — the wordmark face used for the name only */
+@font-face {
+  font-family: "Gedbar";
+  src: url("./assets/Gedbar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   /* surfaces */
   --color-paper: #08080a;
@@ -15,6 +24,7 @@
   --color-accent: #d4af37;
 
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-wordmark: "Gedbar", "Inter", system-ui, sans-serif;
 }
 
 /* ---------- light theme ---------- */
@@ -303,6 +313,25 @@ html.lenis body {
 }
 
 /* small caps label */
+/* the name set in Gedbar — used in the nav and footer lockups */
+/* the logo mark — painted with a CSS mask so it inherits the theme ink
+   (filters on the white PNG produce a solid block in light mode) */
+.brand-mark {
+  display: inline-block;
+  aspect-ratio: 1248 / 1367;
+  background-color: var(--color-ink);
+  -webkit-mask: url("/brand/mark.png") center / contain no-repeat;
+  mask: url("/brand/mark.png") center / contain no-repeat;
+  transition: opacity 200ms ease;
+}
+
+.wordmark {
+  font-family: var(--font-wordmark);
+  font-weight: 400;
+  letter-spacing: 0;
+  font-feature-settings: normal;
+}
+
 .label {
   font-size: 11px;
   line-height: 1;

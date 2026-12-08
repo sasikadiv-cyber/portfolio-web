@@ -2,11 +2,12 @@ export const PROFILE = {
   name: "Sasika Randunuge",
   initials: "SR",
   role: "Web Developer · UI/UX & Graphic Designer",
-  location: "Kandy, Sri Lanka",
   timezone: "Asia/Colombo",
   email: "sasikadiv@gmail.com",
   phone: "+94 70 345 3067",
   whatsapp: "94703453067",
+  age: 19,
+  school: "St. Thomas' College, Matale",
   intro:
     "I build websites — mostly with React, TypeScript and Tailwind. I've been learning by making things since 2020, and I'd rather show you the projects that actually exist than a list of logos.",
 };
@@ -14,9 +15,9 @@ export const PROFILE = {
 /* ---------- about page copy ----------
    Plain and true: no invented agencies, no invented years. */
 export const ABOUT_BIO = {
-  lead: "I started learning to build websites in 2020 — by making them, breaking them, and making them again. Most of what I know came from trying to build something I wanted to exist and then finding out why it didn't work.",
+  lead: "I'm 19, and I started learning to build websites in 2020 — by making them, breaking them, and making them again. Most of what I know came from trying to build something I wanted to exist and then finding out why it didn't work.",
   body: [
-    "The projects I've built are the ones on this site. Thomians' Media is the real one — I worked as the web developer for the media unit's site. The rest are hobby builds, made to learn a stack properly rather than to sell.",
+    "I'm a student at St. Thomas' College, Matale. The projects on this site are what I've built alongside school: Thomians' Media is the real one — I worked as the web developer for the media unit's site. The rest are hobby builds, made to learn a stack properly rather than to sell.",
     "These days I work almost entirely with AI as part of the process — for scaffolding, debugging, and thinking out loud. What that means in practice: I move faster than I used to, and I'm honest about what I'm still learning. The build is mine, the taste is mine, and the work is out there to look at.",
   ],
   closing: "Still learning. Always building. Happy to talk about either.",
@@ -256,7 +257,7 @@ export const SOCIALS = [
 /** About-page photograph — leave this empty until you have a real one, and the
     page shows the typographic monogram card instead. To use a photo, drop it in
     `public/` (e.g. "/portrait.jpg") or paste any URL. */
-export const PORTRAIT = "";
+export const PORTRAIT = "/brand/portrait.png";
 
 /* ---------- full archive page ---------- */
 export type ArchiveCategory = "Website" | "UI/UX" | "Graphic Design";
