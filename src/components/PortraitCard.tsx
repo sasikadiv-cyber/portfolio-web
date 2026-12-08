@@ -1,11 +1,9 @@
-import { PORTRAIT } from "../data/site";
-
 /**
  * The about-page identity block.
  *
- * Drop a real photograph into PORTRAIT (in src/data/site.ts) and this renders it
- * exactly as designed. While PORTRAIT is empty it falls back to the typographic
- * monogram card — no stock faces, no stand-in stranger.
+ * The avatar is the brand lockup (S mark + Gedbar wordmark) as supplied, in two
+ * variants: white-on-transparent for the dark theme, black-on-transparent for
+ * the light theme. No stock faces, no stand-in stranger.
  */
 export default function PortraitCard({
   name,
@@ -16,7 +14,7 @@ export default function PortraitCard({
   initials: string;
   role: string;
 }) {
-  const hasPhoto = Boolean(PORTRAIT);
+  const hasPhoto = true;
 
   return (
     <div
@@ -24,17 +22,14 @@ export default function PortraitCard({
       className="img-frame group relative aspect-[4/5] w-full overflow-hidden rounded-[18px] border border-line bg-paper-2"
     >
       {hasPhoto ? (
-        /* a logo lockup, not a photograph — show all of it, on the brand's
-           own black field, with room to breathe */
-        <div className="absolute inset-0 bg-[#08080a]">
-          <img
-            src={PORTRAIT}
-            alt={`${name} — logo`}
-            loading="eager"
-            fetchPriority="high"
-            decoding="async"
-            className="block h-full w-full object-contain p-[8%]"
-            style={{ filter: "none", transform: "none", scale: "1" }}
+        /* a logo lockup, not a photograph — the artwork carries its own
+           transparent field, so it sits straight on the card surface.
+           White S on dark, black S on light (see .portrait-art in index.css). */
+        <div className="portrait-field absolute inset-0">
+          <div
+            className="portrait-art absolute inset-[8%]"
+            role="img"
+            aria-label={`${name} — logo`}
           />
         </div>
       ) : (

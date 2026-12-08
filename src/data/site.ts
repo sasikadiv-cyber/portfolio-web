@@ -257,8 +257,6 @@ export const SOCIALS = [
 /** About-page photograph — leave this empty until you have a real one, and the
     page shows the typographic monogram card instead. To use a photo, drop it in
     `public/` (e.g. "/portrait.jpg") or paste any URL. */
-export const PORTRAIT = "/brand/portrait.png";
-
 /* ---------- full archive page ---------- */
 export type ArchiveCategory = "Website" | "UI/UX" | "Graphic Design";
 

@@ -314,15 +314,30 @@ html.lenis body {
 
 /* small caps label */
 /* the name set in Gedbar — used in the nav and footer lockups */
-/* the logo mark — painted with a CSS mask so it inherits the theme ink
-   (filters on the white PNG produce a solid block in light mode) */
+/* the logo mark — two supplied artworks: white S on dark, black S on light.
+   Both are transparent-background, so the swap is just a background-image. */
 .brand-mark {
   display: inline-block;
   aspect-ratio: 1248 / 1367;
-  background-color: var(--color-ink);
-  -webkit-mask: url("/brand/mark.png") center / contain no-repeat;
-  mask: url("/brand/mark.png") center / contain no-repeat;
+  background: url("/brand/mark-white.webp") center / contain no-repeat;
   transition: opacity 200ms ease;
+}
+html.light .brand-mark {
+  background-image: url("/brand/mark-black.webp");
+}
+
+/* the about card's lockup — same two-source swap, on the brand's own field */
+.portrait-field {
+  background-color: #08080a;
+}
+html.light .portrait-field {
+  background-color: #f7f3e9;
+}
+.portrait-art {
+  background: url("/brand/portrait-white.webp") center / contain no-repeat;
+}
+html.light .portrait-art {
+  background-image: url("/brand/portrait-black.webp");
 }
 
 .wordmark {
