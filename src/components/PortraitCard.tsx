@@ -21,6 +21,26 @@ export default function PortraitCard({
       data-reveal
       className="img-frame group relative aspect-[4/5] w-full overflow-hidden rounded-[18px] border border-line bg-paper-2"
     >
+      {/* the arrow badge slides in on hover — a quiet link to the contact page */}
+      <a
+        href="#/contact"
+        aria-label="Start a conversation"
+        className="portrait-badge absolute right-4 top-4 z-10 cursor-pointer grid h-10 w-10 place-items-center rounded-full border border-line bg-paper text-ink"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          className="h-4 w-4"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden
+        >
+          <path d="M7 17 17 7M9 7h8v8" />
+        </svg>
+      </a>
+
       {hasPhoto ? (
         /* a logo lockup, not a photograph — the artwork carries its own
            transparent field, so it sits straight on the card surface.
@@ -31,6 +51,8 @@ export default function PortraitCard({
             role="img"
             aria-label={`${name} — logo`}
           />
+          {/* halftone dot wash — fades in on hover, the card's one flourish */}
+          <div aria-hidden className="portrait-halftone absolute inset-0" />
         </div>
       ) : (
         <>

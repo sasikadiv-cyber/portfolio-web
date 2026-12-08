@@ -325,6 +325,78 @@ html.lenis body {
 html.light .brand-mark {
   background-image: url("/brand/mark-black.webp");
 }
+/* the light-theme footer flips to an ink band, so the mark goes back to white */
+html.light .footer-dark .brand-mark {
+  background-image: url("/brand/mark-white.webp");
+}
+
+/* ---------- about card hover — lift, reveal, halftone ---------- */
+.portrait-art {
+  transition:
+    scale 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s ease;
+}
+.img-frame:hover .portrait-art,
+.img-frame:focus-within .portrait-art {
+  scale: 1.05;
+}
+
+/* a dot-matrix wash that only exists on hover — the card's one flourish */
+.portrait-halftone {
+  --dot: var(--color-accent);
+  background-image: radial-gradient(var(--dot) 1.1px, transparent 1.7px);
+  background-size: 8px 8px;
+  opacity: 0;
+  transition: opacity 0.65s ease;
+  mask-image: radial-gradient(
+    130% 110% at 50% 108%,
+    black 0%,
+    transparent 74%
+  );
+  -webkit-mask-image: radial-gradient(
+    130% 110% at 50% 108%,
+    black 0%,
+    transparent 74%
+  );
+}
+html.light .portrait-halftone {
+  --dot: color-mix(in oklab, var(--color-accent) 70%, transparent);
+}
+.img-frame:hover .portrait-halftone,
+.img-frame:focus-within .portrait-halftone {
+  opacity: 0.5;
+}
+
+/* corner arrow badge — hidden until hover, then it slides up into place */
+.portrait-badge {
+  opacity: 0;
+  translate: 0 8px;
+  transition:
+    opacity 0.35s ease,
+    translate 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+.img-frame:hover .portrait-badge,
+.img-frame:focus-within .portrait-badge,
+.portrait-badge:focus-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+.portrait-badge:hover {
+  border-color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .img-frame:hover .portrait-art,
+  .img-frame:focus-within .portrait-art {
+    scale: 1;
+  }
+  .portrait-badge {
+    transition: opacity 0.2s ease;
+    translate: 0 0;
+  }
+}
 
 /* the about card's lockup — same two-source swap, on the brand's own field */
 .portrait-field {
