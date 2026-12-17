@@ -81,7 +81,7 @@ export const PROJECTS: Project[] = [
       "The home of a school broadcasting unit — live match coverage, real-time scores and an archive of years of footage, all run from one CMS.",
     outcome: "Live in production, updated weekly by the students",
     tags: ["Live broadcast", "Realtime scores", "CMS"],
-    image: "https://i.ibb.co/mFCks5Yr/thomiansmedia.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/home.webp",
   },
   {
     id: "nova",
@@ -93,7 +93,7 @@ export const PROJECTS: Project[] = [
       "A full commerce stack built end to end — storefront, cart, Stripe checkout, buyer accounts, order and stock management, and an admin panel for the team.",
     outcome: "Storefront to admin, one build",
     tags: ["Next.js", "Stripe", "Admin panel"],
-    image: "https://i.ibb.co/j92R3dg7/novastorelk.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/webP/home.webp",
   },
   {
     id: "photography",
@@ -105,7 +105,7 @@ export const PROJECTS: Project[] = [
       "A monograph for a photographer — editorial type, cinematic pacing and full-bleed imagery that gets out of the photograph's way.",
     outcome: "A gallery that behaves like a printed folio",
     tags: ["Web design", "React", "Vite"],
-    image: "https://i.ibb.co/33N38fh/photography-site.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/WebP/Hero.webp",
   },
 ];
 
@@ -285,7 +285,7 @@ export const ARCHIVE: ArchiveItem[] = [
     blurb:
       "A complete website for a live broadcasting platform and real-time score updates with a rich CMS",
     tags: ["Web design", "Front-end", "Live platform"],
-    image: "https://i.ibb.co/mFCks5Yr/thomiansmedia.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/home.webp",
     liveUrl: "https://thomians-media-cms.architecturezen8.workers.dev/",
   },
   {
@@ -298,7 +298,7 @@ export const ARCHIVE: ArchiveItem[] = [
     blurb:
       "A digital flagship rooted in quiet luxury — editorial typography, restrained interactions and an end-to-end commerce experience.",
     tags: ["TypeScript", "Next.js", "Front-end", "Back-end"],
-    image: "https://i.ibb.co/j92R3dg7/novastorelk.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/webP/home.webp",
     liveUrl: "https://novastorelk.vercel.app/",
   },
   {
@@ -311,7 +311,7 @@ export const ARCHIVE: ArchiveItem[] = [
     blurb:
       "A visual monograph drawn from geometry, shadow and silence — editorial serif typography, cinematic pacing and an archival photography showcase.",
     tags: ["Cinematic", "React", "Vite", "Accessibility"],
-    image: "https://i.ibb.co/33N38fh/photography-site.webp",
+    image: "https://ik.imagekit.io/Sasikadiv/WebP/Hero.webp",
     liveUrl: "https://hobbyphotographysite.vercel.app/",
   },
 ];
@@ -395,37 +395,37 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     ],
     scores: { performance: 96, accessibility: 100, bestPractices: 92, seo: 100 },
     screens: {
-      desktop: "https://i.ibb.co/v4sx1knF/thomiansmedia2.webp",
-      mobile: "https://i.ibb.co/cS4V0Pb1/thomiansmediamobile.webp",
+      desktop: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/home.webp",
+      mobile: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/preloader.webp",
       url: "live.thomiansmedia.us",
     },
     gallery: [
       {
-        src: "https://i.ibb.co/mn6QcnB/thomiangallart1.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/Live%20Score.webp",
         caption: "Live scores, updated mid-over",
       },
       {
-        src: "https://i.ibb.co/GvkX7hn8/thomiangallart2.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/galarry.webp",
         caption: "The gallery — every event, one archive",
       },
       {
-        src: "https://i.ibb.co/VYCTBGm1/thomiangallart3.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/whether.webp",
         caption: "Match-day weather, at a glance",
       },
       {
-        src: "https://i.ibb.co/bR7bSZ37/thomiangallart4.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/vote.webp",
         caption: "Fan voting, with live results",
       },
       {
-        src: "https://i.ibb.co/5xv6F3ZT/thomiangallart6.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/admin.webp",
         caption: "One dashboard, everything under control",
       },
       {
-        src: "https://i.ibb.co/zKXbw8W/thomiangallart7.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/databases.webp",
         caption: "Traffic insights on the free tier",
       },
       {
-        src: "https://i.ibb.co/5gppPnyx/thomiansmedia5.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/card%20genarator.webp",
         caption: "Fan cards, made in the browser",
       },
     ],
@@ -454,53 +454,53 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     ],
     scores: { performance: 76, accessibility: 93, bestPractices: 100, seo: 92 },
     screens: {
-      desktop: "https://i.ibb.co/WXFkkdv/home.webp",
-      mobile: "https://i.ibb.co/6JwYt2nm/mobile.webp",
+      desktop: "https://ik.imagekit.io/Sasikadiv/webP/home.webp",
+      mobile: "https://ik.imagekit.io/Sasikadiv/webP/mobile.webp",
       url: "novastorelk.vercel.app",
     },
     gallery: [
       {
-        src: "https://i.ibb.co/b5FLKvpH/collections.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/collections.webp",
         caption: "Collections, filtered live",
       },
       {
-        src: "https://i.ibb.co/jkf8mZXK/product.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/product.webp",
         caption: "Product pages with every detail",
       },
       {
-        src: "https://i.ibb.co/LdNDCjnw/clients.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/clients.webp",
         caption: "Buyer accounts, full control",
       },
       {
-        src: "https://i.ibb.co/XfpRGg74/order-tracking.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/order%20tracking.webp",
         caption: "Order tracking, cart to door",
       },
       {
-        src: "https://i.ibb.co/y3qWrFS/payment.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/payment.webp",
         caption: "Stripe checkout, secure by default",
       },
       {
-        src: "https://i.ibb.co/F4f5vZcD/order-management.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/order%20management.webp",
         caption: "Order management, built to configure",
       },
       {
-        src: "https://i.ibb.co/M5hDrW71/stock-management.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/stock%20management.webp",
         caption: "Stock management that keeps count",
       },
       {
-        src: "https://i.ibb.co/Ngm6YDvq/product-add.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/product%20add.webp",
         caption: "Add or retire products in seconds",
       },
       {
-        src: "https://i.ibb.co/nNq73XJw/product-add-3.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/product%20add%203.webp",
         caption: "Variants, colours and sizes",
       },
       {
-        src: "https://i.ibb.co/rRvzDfhN/product-add-2.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/product%20add%202.webp",
         caption: "Product entry, without the friction",
       },
       {
-        src: "https://i.ibb.co/Pv9vjgsM/access-management.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/webP/access%20management.webp",
         caption: "Team access, role by role",
       },
     ],
@@ -528,29 +528,29 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     ],
     scores: { performance: 98, accessibility: 100, bestPractices: 100, seo: 100 },
     screens: {
-      desktop: "https://i.ibb.co/4w0Lyj7Z/Hero.webp",
-      mobile: "https://i.ibb.co/q37XJWHY/mobile-1.webp",
+      desktop: "https://ik.imagekit.io/Sasikadiv/WebP/Hero.webp",
+      mobile: "https://ik.imagekit.io/Sasikadiv/WebP/mobile.webp",
       url: "hobbyphotographysite.vercel.app",
     },
     gallery: [
       {
-        src: "https://i.ibb.co/tpM0G1dB/Services.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/WebP/Services.webp",
         caption: "Services, set in editorial type",
       },
       {
-        src: "https://i.ibb.co/mCd51wkz/Dynamic-Card.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/WebP/Dynamic%20Card.webp",
         caption: "Cards that respond to the cursor",
       },
       {
-        src: "https://i.ibb.co/0713D9z/Contact.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/WebP/Contact.webp",
         caption: "Contact, quietly inviting",
       },
       {
-        src: "https://i.ibb.co/s9F9RCP8/About2.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/WebP/About2.webp",
         caption: "About — the story in first person",
       },
       {
-        src: "https://i.ibb.co/Q7Qm4t0X/About.webp",
+        src: "https://ik.imagekit.io/Sasikadiv/WebP/About2.webp",
         caption: "Banners, full bleed",
       },
     ],

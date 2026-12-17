@@ -5,12 +5,12 @@
  * or bumping MEDIA_VERSION in site.ts — reaches every visitor on the very
  * next render, no manual cache clears needed.
  *
- * Requests still go directly to Pexels / ImgBB — never through a Vercel
+ * Requests still go directly to Pexels / ImageKit / ImgBB — never through a Vercel
  * function or proxy.
  */
 const IMAGE_CACHE_KEY = "portfolio-images";
 const MAX_IMAGE_ENTRIES = 64;
-const IMAGE_HOSTS = new Set(["images.pexels.com", "i.ibb.co"]);
+const IMAGE_HOSTS = new Set(["images.pexels.com", "i.ibb.co", "ik.imagekit.io"]);
 
 self.addEventListener("install", () => {
   self.skipWaiting();

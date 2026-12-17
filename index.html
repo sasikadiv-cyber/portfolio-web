@@ -26,9 +26,9 @@
     <!-- warm up the image CDN connections before the first request (LCP) -->
     <link rel="preconnect" href="https://images.pexels.com" />
     <link rel="dns-prefetch" href="https://images.pexels.com" />
-    <!-- project imagery lives on imgbb — warm that connection too -->
-    <link rel="preconnect" href="https://i.ibb.co" />
-    <link rel="dns-prefetch" href="https://i.ibb.co" />
+    <!-- warm up the ImageKit CDN used for project imagery -->
+    <link rel="preconnect" href="https://ik.imagekit.io" />
+    <link rel="dns-prefetch" href="https://ik.imagekit.io" />
     <!-- hero is the largest paint on the home page — fetch it immediately -->
     <link
       rel="preload"
