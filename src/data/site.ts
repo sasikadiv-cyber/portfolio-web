@@ -396,7 +396,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     scores: { performance: 96, accessibility: 100, bestPractices: 92, seo: 100 },
     screens: {
       desktop: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/home.webp",
-      mobile: "https://ik.imagekit.io/Sasikadiv/thomiansmedia%20project/preloader.webp",
+      mobile: "https://ik.imagekit.io/Sasikadiv/thomiansmediamobile.webp",
       url: "live.thomiansmedia.us",
     },
     gallery: [

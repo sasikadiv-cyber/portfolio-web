@@ -251,6 +251,7 @@ function DesktopShot({
   alt,
   eager = false,
   ratio,
+  fit = "cover",
 }: {
   src: string;
   url: string;
@@ -258,6 +259,7 @@ function DesktopShot({
   eager?: boolean;
   /** per-project override from site.ts, falling back to MEDIA.desktopRatio */
   ratio?: string;
+  fit?: "cover" | "contain";
 }) {
   return (
     <div className="img-frame rounded-[18px] overflow-hidden border border-line bg-paper-2">
@@ -272,7 +274,7 @@ function DesktopShot({
           aspectRatio: ratio ?? MEDIA.desktopRatio,
           objectPosition: MEDIA.desktopAnchor,
         }}
-        className="w-full object-cover"
+        className={`w-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
       />
     </div>
   );
@@ -282,10 +284,12 @@ function MobileShot({
   src,
   alt,
   eager = false,
+  fit = "cover",
 }: {
   src: string;
   alt: string;
   eager?: boolean;
+  fit?: "cover" | "contain";
 }) {
   return (
     <div className="mx-auto w-full">
@@ -302,7 +306,7 @@ function MobileShot({
               aspectRatio: MEDIA.mobileRatio,
               objectPosition: MEDIA.mobileAnchor,
             }}
-            className="w-full object-cover"
+            className={`w-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
           />
         </div>
         {/* home indicator */}
@@ -474,6 +478,7 @@ export default function ProjectPage({
               src={detail.screens.desktop}
               url={detail.screens.url}
               alt={`${item.title} — landing page on desktop`}
+              fit={id === "thomiansmedia" ? "contain" : "cover"}
             />
           </div>
         )}
@@ -497,6 +502,7 @@ export default function ProjectPage({
                 src={detail.screens.desktop}
                 url={detail.screens.url}
                 alt={`${item.title} — product on desktop`}
+                fit={id === "thomiansmedia" ? "contain" : "cover"}
               />
             </div>
             <div className="max-md:mx-auto max-md:mt-8 max-md:max-w-[var(--hero-pmob)] md:absolute md:bottom-0 md:right-[2%] md:w-[var(--hero-pw)] md:min-w-[var(--hero-pmin)] md:max-w-[var(--hero-pmax)]">
@@ -504,6 +510,7 @@ export default function ProjectPage({
                 eager
                 src={detail.screens.mobile}
                 alt={`${item.title} — product on mobile`}
+                fit={id === "thomiansmedia" ? "contain" : "cover"}
               />
             </div>
           </div>
@@ -806,12 +813,14 @@ export default function ProjectPage({
                 src={detail.screens.desktop}
                 url={detail.screens.url}
                 alt={`${item.title} — desktop view`}
+                fit={id === "thomiansmedia" ? "contain" : "cover"}
               />
             ) : (
               <div className="mx-auto w-full max-w-[300px]">
                 <MobileShot
                   src={detail.screens.mobile}
                   alt={`${item.title} — mobile view`}
+                  fit={id === "thomiansmedia" ? "contain" : "cover"}
                 />
               </div>
             )}
