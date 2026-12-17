@@ -96,6 +96,18 @@ export const PROJECTS: Project[] = [
     image: "https://ik.imagekit.io/Sasikadiv/webP/home.webp",
   },
   {
+    id: "cinova",
+    title: "CINOVA",
+    client: "Hobby Project",
+    category: "Cinema booking website",
+    year: "2026",
+    description:
+      "A cinema discovery and booking experience for exploring films, cinema features, tickets and gift cards.",
+    outcome: "A complete cinema experience from film discovery to booking",
+    tags: ["Cinema", "Booking", "Web design"],
+    image: "https://ik.imagekit.io/Sasikadiv/cinova/home.webp?updatedAt=1797527578783",
+  },
+  {
     id: "photography",
     title: "Ravin Fernando",
     client: "Hobby Project",
@@ -207,7 +219,7 @@ export const PROCESS = [
 export const STATS = [
   { count: 1, label: "Live client project" },
   { count: 2020, label: "Building for the web since" },
-  { count: 3, label: "Projects in the archive" },
+  { count: 4, label: "Projects in the archive" },
   { count: 6, label: "Years of learning by building" },
 ];
 
@@ -302,8 +314,21 @@ export const ARCHIVE: ArchiveItem[] = [
     liveUrl: "https://novastorelk.vercel.app/",
   },
   {
-    id: "photography",
+    id: "cinova",
     n: "03",
+    title: "CINOVA",
+    client: "Hobby Project",
+    category: "Website",
+    year: "2026",
+    blurb:
+      "A cinema discovery and booking experience with movie listings, ticket booking, gift cards and a cinema management interface.",
+    tags: ["Cinema", "Booking", "Gift cards", "Web design"],
+    image: "https://ik.imagekit.io/Sasikadiv/cinova/home.webp?updatedAt=1797527578783",
+    liveUrl: "https://cinovalk.vercel.app/",
+  },
+  {
+    id: "photography",
+    n: "04",
     title: "Ravin Fernando",
     client: "Hobby Project",
     category: "Website",
@@ -502,6 +527,58 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
       {
         src: "https://ik.imagekit.io/Sasikadiv/webP/access%20management.webp",
         caption: "Team access, role by role",
+      },
+    ],
+  },
+  cinova: {
+    id: "cinova",
+    overview: [
+      "CINOVA is a cinema experience built around discovering films and making a visit easy to plan. The site brings current and upcoming movies, cinema features and booking links together in one place.",
+      "The case study presents the customer-facing booking experience alongside ticket, gift-card and admin screens, covering the main steps from choosing a film to managing cinema operations.",
+    ],
+    role: "Design & build — cinema booking experience",
+    timeline: "4 days · 2026",
+    deliverables: [
+      "Cinema website design",
+      "Movie discovery and listings",
+      "Ticket booking experience",
+      "Gift-card experience",
+      "Cinema admin interface",
+    ],
+    stack: [
+      { group: "Experience", items: ["Movie discovery", "Ticket booking", "Gift cards"] },
+      { group: "Screens", items: ["Customer website", "Mobile experience", "Admin interface"] },
+    ],
+    scores: { performance: 70, accessibility: 95, bestPractices: 100, seo: 100 },
+    screens: {
+      desktop: "https://ik.imagekit.io/Sasikadiv/cinova/home.webp?updatedAt=1797527578783",
+      mobile: "https://ik.imagekit.io/Sasikadiv/cinova/mobile.webp?updatedAt=1797527578858",
+      url: "cinovalk.vercel.app",
+    },
+    gallery: [
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/ticket.webp?updatedAt=1797527579676",
+        caption: "Digital ticket experience",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/gift%20card.webp?updatedAt=1797527579092",
+        caption: "Cinema gift cards",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/admin.webp?updatedAt=1797527579015",
+        caption: "Cinema management dashboard",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/cast.webp?updatedAt=1797527578811",
+        caption: "Cast and film details",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/booking.webp?updatedAt=1797527578792",
+        caption: "Movie booking flow",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/cinova/gallery%201.webp?updatedAt=1797527578770",
+        caption: "Cinema experience gallery",
       },
     ],
   },
