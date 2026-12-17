@@ -251,7 +251,7 @@ function DesktopShot({
   alt,
   eager = false,
   ratio,
-  fit = "cover",
+  fit = "contain",
 }: {
   src: string;
   url: string;
@@ -284,7 +284,7 @@ function MobileShot({
   src,
   alt,
   eager = false,
-  fit = "cover",
+  fit = "contain",
 }: {
   src: string;
   alt: string;
@@ -478,7 +478,7 @@ export default function ProjectPage({
               src={detail.screens.desktop}
               url={detail.screens.url}
               alt={`${item.title} — landing page on desktop`}
-              fit={id === "thomiansmedia" ? "contain" : "cover"}
+              fit="contain"
             />
           </div>
         )}
@@ -502,7 +502,7 @@ export default function ProjectPage({
                 src={detail.screens.desktop}
                 url={detail.screens.url}
                 alt={`${item.title} — product on desktop`}
-                fit={id === "thomiansmedia" ? "contain" : "cover"}
+                fit="contain"
               />
             </div>
             <div className="max-md:mx-auto max-md:mt-8 max-md:max-w-[var(--hero-pmob)] md:absolute md:bottom-0 md:right-[2%] md:w-[var(--hero-pw)] md:min-w-[var(--hero-pmin)] md:max-w-[var(--hero-pmax)]">
@@ -510,7 +510,7 @@ export default function ProjectPage({
                 eager
                 src={detail.screens.mobile}
                 alt={`${item.title} — product on mobile`}
-                fit={id === "thomiansmedia" ? "contain" : "cover"}
+                fit="contain"
               />
             </div>
           </div>
@@ -813,14 +813,14 @@ export default function ProjectPage({
                 src={detail.screens.desktop}
                 url={detail.screens.url}
                 alt={`${item.title} — desktop view`}
-                fit={id === "thomiansmedia" ? "contain" : "cover"}
+                fit="contain"
               />
             ) : (
               <div className="mx-auto w-full max-w-[300px]">
                 <MobileShot
                   src={detail.screens.mobile}
                   alt={`${item.title} — mobile view`}
-                  fit={id === "thomiansmedia" ? "contain" : "cover"}
+                  fit="contain"
                 />
               </div>
             )}
