@@ -349,7 +349,7 @@ export const ARCHIVE: ArchiveItem[] = [
       "A frontend-only storefront for a small-batch pantry, featuring product discovery, collection booking and a considered mobile experience.",
     tags: ["Frontend", "Vite", "React", "TypeScript"],
     image: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/hero.webp?updatedAt=1797936742166",
-    liveUrl: "https://velverspices.vercel.app/#/shop",
+    liveUrl: "https://velverspices.vercel.app/",
   },
   {
     id: "photography",
