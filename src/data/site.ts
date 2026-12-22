@@ -108,6 +108,18 @@ export const PROJECTS: Project[] = [
     image: "https://ik.imagekit.io/Sasikadiv/cinova/home.webp?updatedAt=1797527578783",
   },
   {
+    id: "velvet-spices",
+    title: "Velvet Spices",
+    client: "Hobby Project",
+    category: "Website — frontend",
+    year: "2026",
+    description:
+      "A polished storefront for a small-batch pantry, with product discovery, menu details and collection booking built for the web.",
+    outcome: "A complete responsive storefront experience, built in one day",
+    tags: ["Frontend", "Vite", "React", "TypeScript"],
+    image: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/hero.webp?updatedAt=1797936742166",
+  },
+  {
     id: "photography",
     title: "Ravin Fernando",
     client: "Hobby Project",
@@ -219,7 +231,7 @@ export const PROCESS = [
 export const STATS = [
   { count: 1, label: "Live client project" },
   { count: 2020, label: "Building for the web since" },
-  { count: 4, label: "Projects in the archive" },
+  { count: 5, label: "Projects in the archive" },
   { count: 6, label: "Years of learning by building" },
 ];
 
@@ -327,8 +339,21 @@ export const ARCHIVE: ArchiveItem[] = [
     liveUrl: "https://cinovalk.vercel.app/",
   },
   {
-    id: "photography",
+    id: "velvet-spices",
     n: "04",
+    title: "Velvet Spices",
+    client: "Hobby Project",
+    category: "Website",
+    year: "2026",
+    blurb:
+      "A frontend-only storefront for a small-batch pantry, featuring product discovery, collection booking and a considered mobile experience.",
+    tags: ["Frontend", "Vite", "React", "TypeScript"],
+    image: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/hero.webp?updatedAt=1797936742166",
+    liveUrl: "https://velverspices.vercel.app/#/shop",
+  },
+  {
+    id: "photography",
+    n: "05",
     title: "Ravin Fernando",
     client: "Hobby Project",
     category: "Website",
@@ -579,6 +604,60 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
       {
         src: "https://ik.imagekit.io/Sasikadiv/cinova/gallery%201.webp?updatedAt=1797527578770",
         caption: "Cinema experience gallery",
+      },
+    ],
+  },
+  "velvet-spices": {
+    id: "velvet-spices",
+    overview: [
+      "Velvet Spices is a frontend-only storefront for a small-batch pantry. It presents the kitchen's collection, featured products and menu in a warm, editorial shopping experience.",
+      "The responsive experience also includes booking and cart screens, while collection details make the pickup-only model clear. Built from design through frontend implementation in a single day.",
+    ],
+    role: "Frontend design & build",
+    timeline: "1 day · 2026",
+    deliverables: [
+      "Responsive storefront",
+      "Product discovery and menu",
+      "Booking and cart interfaces",
+      "About and brand pages",
+      "Motion and scroll reveals",
+    ],
+    stack: [
+      { group: "Framework", items: ["Vite", "React"] },
+      { group: "Languages", items: ["TypeScript", "CSS"] },
+      { group: "Motion", items: ["CSS keyframes", "Scroll reveals"] },
+      { group: "Platform", items: ["Vercel", "Vercel Analytics"] },
+    ],
+    scores: { performance: 100, accessibility: 96, bestPractices: 100, seo: 100 },
+    screens: {
+      desktop: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/hero.webp?updatedAt=1797936742166",
+      mobile: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/mobile.webp?updatedAt=1797936742265",
+      url: "velverspices.vercel.app",
+    },
+    gallery: [
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/featured.webp?updatedAt=1797936742272",
+        caption: "Featured pantry selection",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/menu.webp?updatedAt=1797936742258",
+        caption: "The menu and product collection",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/booking.webp?updatedAt=1797936742047",
+        caption: "Collection booking experience",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/cart.webp?updatedAt=1797936742019",
+        caption: "Shopping cart interface",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/shop.webp",
+        caption: "Shop and product discovery",
+      },
+      {
+        src: "https://ik.imagekit.io/Sasikadiv/velvet%20spices/about.webp",
+        caption: "The story behind Velvet Spices",
       },
     ],
   },
